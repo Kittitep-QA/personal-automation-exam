@@ -28,4 +28,4 @@ For schema testing scenario, It is similar to Negative scenario. If the developm
 
 
 ## Anything I would do differently with more time
-If I had more time I would create more schema testing case that it hasn't been completed yet, organize log in terminal while execution to be better and generate a beautified report file by using posible dependencies to easily investigate log whether PASSED or FAILED.
+If I had more time I would create more schema testing case that it hasn't been completed yet, organize log in terminal while execution to be better, create edge cases to close a small vulnerability points and generate a beautified report file by using posible dependencies to easily investigate log whether PASSED or FAILED.
