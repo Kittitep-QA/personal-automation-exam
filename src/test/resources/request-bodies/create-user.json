@@ -1,0 +1,6 @@
+{
+  "email": "{{EMAIL_PREFIX}}@example.com",
+  "gender": "female",
+  "name": "new data",
+  "status": "active"
+}
