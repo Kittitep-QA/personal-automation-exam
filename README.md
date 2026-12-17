@@ -2,8 +2,8 @@
 building automated API coverage
 
 ## To run the API test
-Most necessary library and dependency are in pom.xml
-It automatically downloads or updates by itself
+Most necessary library and dependency are in pom.xml.
+It automatically downloads or updates by itself.
 
 ```powershell
 git clone https://github.com/Kittitep-QA/personal-automation-exam.git
